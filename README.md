@@ -1,49 +1,42 @@
-# Starlight Starter Kit: Basics
+# YDW Docs – Built with Astro Docs Template
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+YDW Docs is a lightweight and minimal documentation website built using Astro’s official documentation template.  
+This project was created for demo and testing purposes, allowing me to maintain personal notes for HTML, CSS, and JavaScript in a clean, MDN-style layout.
 
-```
-npm create astro@latest -- --template starlight
-```
+Astro’s built-in docs starter makes the setup extremely simple — modify the default layout, add your Markdown files, and you’re ready to go.  
+I made a few small layout tweaks and organized my notes within the provided folder structure.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## 🚀 Features
+- Clean and minimal documentation layout  
+- Fast and highly lightweight  
+- Easy-to-navigate sidebar  
+- Simple Markdown-based content  
+- Uses Tailwind CSS for quick styling adjustments  
+- Perfect for personal notes or small documentation websites  
 
-## 🚀 Project Structure
+## 📘 How to Use
+Anyone who wants to use this template can clone the project and start adding their own Markdown notes right away.  
+You can keep the existing folder structure or customize it as needed.
 
-Inside of your Astro + Starlight project, you'll see the following folders and files:
+Astro is an excellent choice for **static websites** such as portfolios, documentation pages, or small content-driven projects.
 
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
-│   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
-```
+## 🛠 Installation
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
+```bash
+git clone <your-repo-link>
+npm install
+npm run dev
+````
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+Your documentation site will now be running and ready for customization.
 
-Static assets, like favicons, can be placed in the `public/` directory.
+---
 
-## 🧞 Commands
+## 📸 Screenshot
 
-All commands are run from the root of the project, from a terminal:
+![Project Screenshot](public/image.png)
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+---
 
-## 👀 Want to learn more?
-
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+## 🔗 Live Demo
+[https://your-demo-link-here.com](https://your-demo-link-here.com)
